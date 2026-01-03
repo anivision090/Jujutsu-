@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ani Vision - Premium Anime Edits</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Sticky Header -->
+    <header class="header">
+        <div class="header-container">
+            <!-- Logo Icon -->
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <!-- Center Title -->
+            <div class="header-center">
+                <h1 class="site-title">Ani Vision</h1>
+                <p class="site-subtitle">by Delwa</p>
+            </div>
+            
+            <!-- Future Ads Space (Right Side) -->
+            <div class="header-ads-placeholder" aria-hidden="true">
+                <!-- Future Ad Space -->
+            </div>
+        </div>
+    </header>
+
+    <!-- Side Navigation Menu -->
+    <nav class="side-menu" id="sideMenu">
+        <div class="menu-header">
+            <button class="menu-close" id="menuClose">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <ul class="menu-list">
+            <li><a href="#" class="menu-item active" data-section="home"><i class="fas fa-home"></i> Home</a></li>
+            <li><a href="#" class="menu-item" data-section="category"><i class="fas fa-th-large"></i> Category</a></li>
+            <li><a href="#" class="menu-item" data-section="history"><i class="fas fa-history"></i> History</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Home Section -->
+        <section class="section active" id="homeSection">
+            <div class="hero">
+                <h2 class="hero-title">Premium Anime Edits</h2>
+                <p class="hero-subtitle">Watch the best anime moments in stunning quality</p>
+                
+                <div class="cta-container">
+                    <button class="cta-button" id="getVideoBtn">
+                        <span class="cta-text">Get Video</span>
+                        <span class="cta-glow"></span>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Future Ads Space -->
+            <div class="ads-placeholder" aria-hidden="true">
+                <!-- Future Ad Space -->
+            </div>
+        </section>
+
+        <!-- Category Section -->
+        <section class="section" id="categorySection">
+            <div class="section-header">
+                <h2>Browse Categories</h2>
+                <p>Select a category to filter videos</p>
+            </div>
+            
+            <div class="category-list">
+                <button class="category-btn active" data-category="all">All Edits</button>
+                <button class="category-btn" data-category="basic">Basic Edits</button>
+                <button class="category-btn" data-category="standard">Standard Edits</button>
+                <button class="category-btn" data-category="high">High Quality Edits</button>
+                <button class="category-btn" data-category="best">Best of Ani Vision</button>
+            </div>
+            
+            <div class="video-player-container" id="videoContainer">
+                <!-- Video player will be inserted here -->
+            </div>
+            
+            <!-- Future Ads Space -->
+            <div class="ads-placeholder" aria-hidden="true">
+                <!-- Future Ad Space -->
+            </div>
+        </section>
+
+        <!-- History Section -->
+        <section class="section" id="historySection">
+            <div class="section-header">
+                <h2>Watch History</h2>
+                <p>Your recently watched videos</p>
+            </div>
+            
+            <div class="history-container">
+                <div class="history-list" id="historyList">
+                    <!-- History items will be inserted here -->
+                </div>
+                
+                <div class="empty-history" id="emptyHistory">
+                    <i class="fas fa-history empty-icon"></i>
+                    <h3>No history available</h3>
+                    <p>You haven't watched any videos yet</p>
+                    <button class="watch-videos-btn" id="watchVideosBtn">Watch Videos</button>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Future Ads Space -->
+        <div class="ads-placeholder bottom-ads" aria-hidden="true">
+            <!-- Future Ad Space -->
+        </div>
+    </main>
+
+    <!-- Video Controls -->
+    <div class="video-controls" id="videoControls">
+        <button class="control-btn prev-btn" id="prevBtn">
+            <i class="fas fa-chevron-left"></i> Previous
+        </button>
+        
+        <button class="control-btn download-btn" id="downloadBtn">
+            <i class="fas fa-download"></i> Download
+        </button>
+        
+        <button class="control-btn next-btn" id="nextBtn">
+            Next <i class="fas fa-chevron-right"></i>
+        </button>
+    </div>
+
+    <!-- Popup Modal (Reusable) -->
+    <div class="popup-overlay" id="popupOverlay">
+        <div class="popup-container" id="popupContainer">
+            <button class="popup-close" id="popupClose">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="popup-content" id="popupContent">
+                <!-- Popup content will be inserted here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-links">
+            <button class="footer-link" data-page="terms">Terms & Conditions</button>
+            <button class="footer-link" data-page="privacy">Privacy Policy</button>
+            <button class="footer-link" data-page="contact">Contact</button>
+        </div>
+        <p class="footer-copyright">&copy; 2024 Ani Vision. All rights reserved.</p>
+    </footer>
+
+    <!-- Legal Pages (Hidden) -->
+    <div class="legal-pages">
+        <!-- Terms & Conditions -->
+        <div class="legal-page" id="termsPage">
+            <div class="legal-header">
+                <h2>Terms & Conditions</h2>
+                <button class="legal-back">← Back</button>
+            </div>
+            <div class="legal-content">
+                <h3>Welcome to Ani Vision</h3>
+                <p>These terms and conditions outline the rules and regulations for the use of Ani Vision's Website.</p>
+                
+                <h4>1. Acceptance of Terms</h4>
+                <p>By accessing this website we assume you accept these terms and conditions. Do not continue to use Ani Vision if you do not agree to take all of the terms and conditions stated on this page.</p>
+                
+                <h4>2. License</h4>
+                <p>Unless otherwise stated, Ani Vision and/or its licensors own the intellectual property rights for all material on Ani Vision. All intellectual property rights are reserved. You may access this from Ani Vision for your own personal use subjected to restrictions set in these terms and conditions.</p>
+                
+                <h4>3. Restrictions</h4>
+                <p>You are specifically restricted from all of the following:</p>
+                <ul>
+                    <li>publishing any website material in any other media;</li>
+                    <li>selling, sublicensing and/or otherwise commercializing any website material;</li>
+                    <li>publicly performing and/or showing any website material;</li>
+                    <li>using this website in any way that is or may be damaging to this website;</li>
+                    <li>using this website contrary to applicable laws and regulations, or in any way may cause harm to the website, or to any person or business entity;</li>
+                    <li>engaging in any data mining, data harvesting, data extracting or any other similar activity in relation to this website;</li>
+                    <li>using this website to engage in any advertising or marketing.</li>
+                </ul>
+                
+                <h4>4. Your Content</h4>
+                <p>In these Terms and Conditions, "Your Content" shall mean any audio, video text, images or other material you choose to display on this Website. By displaying Your Content, you grant Ani Vision a non-exclusive, worldwide irrevocable, sub licensable license to use, reproduce, adapt, publish, translate and distribute it in any and all media.</p>
+                
+                <h4>5. No warranties</h4>
+                <p>This Website is provided "as is," with all faults, and Ani Vision express no representations or warranties, of any kind related to this Website or the materials contained on this Website.</p>
+                
+                <h4>6. Limitation of liability</h4>
+                <p>In no event shall Ani Vision, nor any of its officers, directors and employees, shall be held liable for anything arising out of or in any way connected with your use of this Website whether such liability is under contract. Ani Vision, including its officers, directors and employees shall not be held liable for any indirect, consequential or special liability arising out of or in any way related to your use of this Website.</p>
+                
+                <h4>7. Indemnification</h4>
+                <p>You hereby indemnify to the fullest extent Ani Vision from and against any and/or all liabilities, costs, demands, causes of action, damages and expenses arising in any way related to your breach of any of the provisions of these Terms.</p>
+                
+                <h4>8. Severability</h4>
+                <p>If any provision of these Terms is found to be invalid under any applicable law, such provisions shall be deleted without affecting the remaining provisions herein.</p>
+                
+                <h4>9. Variation of Terms</h4>
+                <p>Ani Vision is permitted to revise these Terms at any time as it sees fit, and by using this Website you are expected to review these Terms on a regular basis.</p>
+                
+                <h4>10. Assignment</h4>
+                <p>Ani Vision is allowed to assign, transfer, and subcontract its rights and/or obligations under these Terms without any notification. However, you are not allowed to assign, transfer, or subcontract any of your rights and/or obligations under these Terms.</p>
+                
+                <h4>11. Entire Agreement</h4>
+                <p>These Terms constitute the entire agreement between Ani Vision and you in relation to your use of this Website, and supersede all prior agreements and understandings.</p>
+                
+                <h4>12. Governing Law & Jurisdiction</h4>
+                <p>These Terms will be governed by and interpreted in accordance with the laws of the State of [Your State], and you submit to the non-exclusive jurisdiction of the state and federal courts located in [Your State] for the resolution of any disputes.</p>
+                
+                <p>Last updated: January 2024</p>
+            </div>
+        </div>
+        
+        <!-- Privacy Policy -->
+        <div class="legal-page" id="privacyPage">
+            <div class="legal-header">
+                <h2>Privacy Policy</h2>
+                <button class="legal-back">← Back</button>
+            </div>
+            <div class="legal-content">
+                <h3>Privacy Policy for Ani Vision</h3>
+                <p>This privacy policy will be updated soon with detailed information about how we collect, use, and protect your personal data.</p>
+                <p>Content will be updated later with comprehensive privacy practices.</p>
+            </div>
+        </div>
+        
+        <!-- Contact -->
+        <div class="legal-page" id="contactPage">
+            <div class="legal-header">
+                <h2>Contact Us</h2>
+                <button class="legal-back">← Back</button>
+            </div>
+            <div class="legal-content">
+                <h3>Get in Touch</h3>
+                <p>Contact information and support details will be updated later.</p>
+                <p>Content will be updated soon with proper contact channels.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
